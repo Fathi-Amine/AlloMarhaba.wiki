@@ -1,10 +1,10 @@
-**# Fonctionnalités**
+# **Fonctionnalités**
 
 ***
 
 **Le projet AlloMedia est conçu avec un ensemble complet de fonctionnalités pour répondre aux besoins variés des utilisateurs. Ces caractéristiques visent à optimiser l'expérience de commande, de livraison et de gestion des restaurants, garantissant ainsi une plateforme intégrée et conviviale. Voici un aperçu détaillé des principales fonctionnalités du projet :**
 
-** ## 3.1 Pour le Client**
+## **3.1 Pour le Client**
 **3.1.1 Recherche Avancée de Restaurants**
 * Explorez les restaurants avec une recherche avancée basée sur des critères tels que le nom, le type de cuisine, et l'emplacement.
 **3.1.2 Passage de Commande Intuitif**
