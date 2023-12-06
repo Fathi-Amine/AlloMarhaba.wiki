@@ -14,14 +14,14 @@
 **3.1.4 Historique des Commandes**
 * Accédez à un historique complet de vos commandes passées pour faciliter la répétition des commandes et la gestion de vos préférences.
 
-**## 3.2 Pour le Livreur**
+## **3.2 Pour le Livreur**
 
 **3.2.1 Réception des Notifications**
 * Recevez des notifications instantanées lorsqu'une nouvelle commande est prête pour la livraison.
 **3.2.2 Confirmation de la Livraison**
 * Confirmez la livraison de la commande une fois effectuée, assurant une communication en temps réel avec le client.
 
-## 3.3 Pour le Gestionnaire de Restaurant**
+## **3.3 Pour le Gestionnaire de Restaurant**
 
 **3.3.1 Gestion du Menu**
 * Ajoutez, modifiez ou supprimez des articles du menu pour maintenir une offre diversifiée et adaptable.
