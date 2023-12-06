@@ -1,4 +1,3 @@
-# Documentation des Routes Front-End
 
 Le fichier principal du projet définit les routes front-end à l'aide de la bibliothèque de routage `react-router`. Ci-dessous se trouve une documentation des principales routes utilisées dans l'application.
 
